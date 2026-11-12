@@ -148,10 +148,10 @@ The API response also includes:
 ## Use cases
 Here are some use cases for the Google News API:
 
-- Build news aggregation apps with customizable topics.
+- Measure how often your brand appears in the news compared with competitors.
 - Monitor brand mentions and media coverage.
 - Track industry news and competitor announcements.
-- Create news feeds for specific topics or publications.
+- Find which publications cover a topic most, e.g., to plan PR outreach.
 - Build media monitoring tools for PR and communications.
 - Analyze news trends and sentiment over time.
 
